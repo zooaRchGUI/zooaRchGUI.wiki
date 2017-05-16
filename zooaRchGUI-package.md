@@ -1,1 +1,0 @@
-[Link to zooaRchGUI User Manual](http://www.eotarola.com/zooaRchGUI/UserManual.html)
